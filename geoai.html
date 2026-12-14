@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="description" content="Evaluation of pretrained GeoAI models for campus land-cover classification, green-space extraction and parking-space detection in ArcGIS Pro.">
+<title>GeoAI Feature Extraction | Bimisha Upadhyaya</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#f8f7f2;color:#26332d;font:16px/1.7 Arial,sans-serif}a{color:#23443b}a:focus-visible{outline:3px solid #b47d3b;outline-offset:4px}nav{padding:18px max(6%,calc((100% - 1050px)/2));background:#fff;border-bottom:1px solid #dedfd7}header{background:#23443b;color:#fff;padding:52px max(6%,calc((100% - 1050px)/2))}header p{max-width:750px;color:#e1e8e2}h1,h2{font-family:Georgia,serif;font-weight:normal;line-height:1.2}h1{font-size:clamp(32px,5vw,54px);margin:15px 0}h2{color:#23443b;font-size:30px;margin:0 0 15px}h3{font-size:18px;margin:0 0 8px}main{max-width:1050px;margin:auto;padding:42px 6%}section{margin-bottom:45px}p{max-width:80ch}.eyebrow{font-size:12px;letter-spacing:2px;text-transform:uppercase}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(230px,100%),1fr));gap:14px}.tile{background:#fff;border:1px solid #dedfd7;border-radius:6px;padding:20px}.tile p{margin:0}.tags{display:flex;flex-wrap:wrap;gap:9px}.tags span{background:#fff;border:1px solid #dedfd7;border-radius:4px;padding:6px 12px;font-size:14px}.note{border-left:3px solid #6c897a;padding:4px 16px;color:#46564d}.num{font:30px Georgia,serif;color:#23443b;margin-bottom:8px}footer{background:#23443b;color:white;text-align:center;padding:24px}figure{margin:0 0 25px}figure img{display:block;width:100%;height:auto;border-radius:6px}figcaption{font-size:14px;color:#46564d}</style>
+</head>
+<body>
+<nav aria-label="Portfolio navigation"><a href="index.html#projects">&larr; Back to Portfolio</a></nav>
+<header>
+<div class="eyebrow">University GIS experience / GeoAI</div>
+<h1>GeoAI Feature Extraction &amp; Model Evaluation</h1>
+<p>Ohio University &middot; Athens, Ohio</p>
+<p>Exploring the suitability of pretrained deep-learning models for extracting geographic information from aerial imagery.</p>
+</header>
+<main>
+<section>
+<h2>Project Overview</h2>
+<p>I explored GeoAI workflows in ArcGIS Pro using aerial imagery and pretrained models from Esri Living Atlas. The work examined how automated classification and object detection can support campus-scale mapping, and how model outputs must be reviewed before they are used in GIS analysis.</p>
+<p class="note">This is a retrospective technical case study. Original maps, model output files and quantitative accuracy assessments are not currently available for publication.</p>
+</section>
+<section>
+<h2>Technical Workflow</h2>
+<div class="grid">
+<article class="tile"><div class="num">01</div><h3>Prepare imagery</h3><p>Extract campus imagery from a tile package and export a 1 m, three-band RGB GeoTIFF with unsigned 8-bit pixel values.</p></article>
+<article class="tile"><div class="num">02</div><h3>Run pretrained models</h3><p>Evaluate land-cover pixel classification and parking-space object detection as separate workflows in ArcGIS Pro.</p></article>
+<article class="tile"><div class="num">03</div><h3>Extract spatial features</h3><p>Select tree canopy and low vegetation classes, convert selected raster areas to polygons and calculate area.</p></article>
+<article class="tile"><div class="num">04</div><h3>Review output quality</h3><p>Visually inspect classification patterns, overlapping detections and apparent errors before interpreting the results.</p></article>
+</div>
+</section>
+<section>
+<h2>Model Experiments</h2>
+<div class="grid">
+<article class="tile"><div class="eyebrow">Pixel classification</div><h3>Land Cover and Green Space</h3><p>I applied the High Resolution Land Cover Classification – USA pretrained model, then used tree canopy and low vegetation classes to explore green-space delineation. Raster-to-polygon conversion enabled area calculations. Classification patterns were reviewed visually; no independently validated area totals are reported here.</p></article>
+<article class="tile"><div class="eyebrow">Object detection</div><h3>Parking-Space Detection</h3><p>I tested the pretrained Parking Spot Detection – USA model using Detect Objects Using Deep Learning. The experiment included a confidence threshold of 0.65. The output contained overlapping and inaccurate detections, limiting its suitability for reliable parking-space mapping.</p></article>
+</div>
+</section>
+<section>
+<h2>Lessons Learned &amp; Limitations</h2>
+<p>Pretrained models provide a starting point, but visual review of the parking-space output showed that a model may not transfer reliably to local imagery. Image resolution, training-data differences and inference settings are factors worth investigating before accepting the extracted features.</p>
+<ul><li>No verified precision, recall, detection counts or classification accuracy metrics are available.</li><li>A model confidence threshold is not the same as measured detection accuracy.</li><li>The results should not be treated as an operational inventory without reference data and validation.</li></ul>
+<h3>Potential Next Steps</h3>
+<p>A proposed improvement workflow would involve labeling local examples, exporting training data, training or fine-tuning an appropriate model and evaluating outputs against independent reference data. These steps are proposed rather than claimed as completed results.</p>
+</section>
+<section>
+<h2>Tools &amp; Technologies</h2>
+<div class="tags"><span>ArcGIS Pro</span><span>Esri Living Atlas</span><span>Pretrained deep-learning models</span><span>GeoTIFF</span><span>Raster classification</span><span>Object detection</span><span>Raster to polygon</span><span>Area calculation</span><span>Visual QA/QC</span></div>
+</section>
+<section>
+<h2>Project Takeaway</h2>
+<p>This experience strengthened my understanding of imagery preparation, automated feature extraction, raster and vector processing, and the importance of evaluating GeoAI output quality before incorporating automated results into downstream spatial analysis.</p>
+</section>
+</main>
+<footer>Bimisha Upadhyaya | Geospatial Portfolio</footer>
+</body>
+</html>
