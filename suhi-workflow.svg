@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500" role="img" aria-labelledby="title desc">
+<title id="title">Urban heat and social vulnerability research workflow</title><desc id="desc">Landsat 8 summer imagery processed in Google Earth Engine yields land surface temperature, NDVI and NDBI. Land cover supports the urban-rural comparison. Surface urban heat island intensity is summarized by census tract in ArcGIS Pro and integrated with CDC social vulnerability data. Research in progress.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#648476" stroke-width="1.4"/></marker></defs>
+<rect width="820" height="500" fill="#eef2eb"/>
+<rect width="820" height="105" fill="#23443b"/>
+<g text-anchor="middle" font-family="Arial,sans-serif">
+<text x="410" y="26" font-size="14" letter-spacing="2" fill="#d5e4db">GRADUATE RESEARCH • 2014–2024</text>
+<text x="410" y="62" font-family="Georgia,serif" font-size="34" fill="white">Urban heat &amp; social vulnerability</text>
+<text x="410" y="87" font-size="17" fill="#d5e4db">Franklin County, Ohio</text>
+<g fill="#fff" stroke="#b7c9bd" stroke-width="1.5"><rect x="26" y="122" width="240" height="65" rx="8"/><rect x="290" y="122" width="240" height="65" rx="8"/><rect x="554" y="122" width="240" height="65" rx="8"/></g>
+<g fill="#23443b" font-size="23" font-weight="bold"><text x="146" y="149">Landsat 8</text><text x="410" y="149">NLCD</text><text x="674" y="149">CDC / ATSDR SVI</text></g>
+<g fill="#456456" font-size="16"><text x="146" y="172">Summer imagery</text><text x="410" y="172">Land cover</text><text x="674" y="172">Social vulnerability</text></g>
+<g stroke="#648476" stroke-width="2.5" fill="none" marker-end="url(#arrow)"><path d="M146 187V205"/><path d="M410 187V205"/><path d="M266 241H287"/><path d="M410 272V299"/><path d="M674 187V343H648"/><path d="M410 371V390"/></g>
+<rect x="26" y="211" width="240" height="61" rx="8" fill="#d3e2d7" stroke="#a6bcae"/>
+<text x="146" y="234" font-size="19" font-weight="bold" fill="#23443b">Earth Engine + Python</text><text x="146" y="256" font-size="16" fill="#456456">LST • NDVI • NDBI</text>
+<rect x="290" y="211" width="240" height="61" rx="8" fill="#e9d9b7" stroke="#c6b28a"/>
+<text x="410" y="234" font-size="20" font-weight="bold" fill="#62492d">SUHI intensity</text><text x="410" y="256" font-size="16" fill="#62492d">Relative to rural reference</text>
+<rect x="176" y="305" width="468" height="66" rx="8" fill="#d3e2d7" stroke="#a6bcae"/>
+<text x="410" y="330" font-size="23" font-weight="bold" fill="#23443b">Census tract analysis</text><text x="410" y="353" font-size="17" fill="#456456">ArcGIS Pro • Zonal statistics • SVI integration</text>
+<rect x="110" y="396" width="600" height="65" rx="8" fill="#23443b"/>
+<text x="410" y="422" font-size="24" font-weight="bold" fill="white">Heat vulnerability assessment</text><text x="410" y="445" font-size="17" fill="#d5e4db">Spatial patterns and change over time</text>
+<text x="410" y="484" font-size="14" fill="#456456">Conceptual methodology • Research in progress</text>
+</g></svg>
