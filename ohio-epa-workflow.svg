@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="820" height="500" viewBox="0 0 820 500" role="img" aria-labelledby="title desc">
+<title id="title">Environmental GIS data workflow</title><desc id="desc">AQS monitoring, EIS emissions and TRI releases feed data preparation and quality checks, enterprise GIS, and interactive web mapping. Conceptual diagram, not an agency system screenshot.</desc>
+<defs><marker id="arrow" markerWidth="8" markerHeight="8" refX="6" refY="3" orient="auto"><path d="M0 0L6 3L0 6" fill="none" stroke="#648476" stroke-width="1.5"/></marker></defs>
+<rect width="820" height="500" fill="#eef2eb"/>
+<rect width="820" height="105" fill="#23443b"/>
+<text x="410" y="30" text-anchor="middle" font-family="Arial,sans-serif" font-size="14" letter-spacing="3" fill="#d5e4db">ENVIRONMENTAL GIS • OHIO EPA INTERNSHIP</text>
+<text x="410" y="73" text-anchor="middle" font-family="Georgia,serif" font-size="34" fill="white">From data to interactive maps</text>
+<g font-family="Arial,sans-serif" text-anchor="middle">
+<g fill="#fff" stroke="#b7c9bd" stroke-width="1.5"><rect x="42" y="128" width="224" height="90" rx="9"/><rect x="298" y="128" width="224" height="90" rx="9"/><rect x="554" y="128" width="224" height="90" rx="9"/></g>
+<g fill="#23443b" font-size="25" font-weight="bold"><text x="154" y="164">AQS</text><text x="410" y="164">EIS</text><text x="666" y="164">TRI</text></g>
+<g fill="#4d6459" font-size="18"><text x="154" y="191">Air monitoring</text><text x="410" y="191">Emissions inventory</text><text x="666" y="191">Toxic releases</text></g>
+<g stroke="#648476" stroke-width="2.5" fill="none"><path d="M154 218V241H410"/><path d="M666 218V241H410"/><path d="M410 218V265" marker-end="url(#arrow)"/></g>
+<rect x="100" y="273" width="620" height="61" rx="9" fill="#d3e2d7" stroke="#a6bcae"/>
+<text x="410" y="299" fill="#23443b" font-size="23" font-weight="bold">Data preparation &amp; QA/QC</text><text x="410" y="321" fill="#456456" font-size="16">Clean • Validate • Integrate</text>
+<g fill="none" stroke="#648476" stroke-width="2.5" marker-end="url(#arrow)"><path d="M410 334V350H218V365"/></g>
+<rect x="42" y="371" width="352" height="79" rx="9" fill="#23443b"/><rect x="426" y="371" width="352" height="79" rx="9" fill="#23443b"/>
+<path d="M395 410H424" stroke="#648476" stroke-width="2.5" marker-end="url(#arrow)"/>
+<g fill="white" font-size="23" font-weight="bold"><text x="218" y="403">Enterprise GIS</text><text x="602" y="403">Interactive web maps</text></g><g fill="#dce9df" font-size="17"><text x="218" y="430">Feature services &amp; relationships</text><text x="602" y="430">ArcGIS Experience Builder</text></g>
+<text x="410" y="480" fill="#50675b" font-size="14">Conceptual workflow • Not an internal agency screenshot</text>
+</g></svg>
